@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-08-20T12:43:19.848Z",
+  "generated": "2026-12-31T18:55:01.390Z",
   "title": "Cucumber",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "53bb00fec6a6785c7fbdb00237d4da182e035802",
+    "commit": "747e179d135cb0f1c1ebb35f153a0ca373d33a32",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-template/actions/runs/32370212205"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-template/actions/runs/53020605859"
   },
   "latestRun": {
-    "timestamp": "2026-08-20T12:43:19.327Z",
-    "label": "3592",
+    "timestamp": "2026-12-31T18:55:00.945Z",
+    "label": "3594",
     "totals": {
       "passed": 2,
       "failed": 0,
@@ -20,9 +20,9 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 1243
+    "duration": 883
   },
-  "runs": 2,
+  "runs": 3,
   "delta": {
     "passed": 0,
     "failed": 0,
@@ -48,12 +48,12 @@
     {
       "name": "Basic expressions",
       "source": "mathjs-api/expressions.feature:26",
-      "duration": 1243
+      "duration": 883
     },
     {
       "name": "Multiple expressions",
       "source": "mathjs-api/expressions.feature:30",
-      "duration": 241
+      "duration": 204
     }
   ]
 }

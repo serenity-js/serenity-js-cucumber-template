@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 1243,
-    "startedAt": "2026-08-20T12:43:19.327Z",
-    "finishedAt": "2026-08-20T12:43:20.570Z",
+    "duration": 883,
+    "startedAt": "2026-12-31T18:55:00.945Z",
+    "finishedAt": "2026-12-31T18:55:01.828Z",
     "testRunner": "Cucumber"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Basic expressions",
       "category": "Expressions",
       "outcome": "SUCCESS",
-      "duration": 1243,
-      "startedAt": "2026-08-20T12:43:19.327Z",
+      "duration": 883,
+      "startedAt": "2026-12-31T18:55:00.945Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
         "line": 26
@@ -55,6 +55,13 @@ window.__SERENITY_REPORT_DATA__ = {
           "run": "3592",
           "timestamp": "2026-08-20T12:43:19.327Z",
           "duration": 1243,
+          "activities": []
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "3594",
+          "timestamp": "2026-12-31T18:55:00.945Z",
+          "duration": 883,
           "activities": []
         }
       ],
@@ -94,7 +101,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "expected_result": "5"
             },
             "outcome": "SUCCESS",
-            "duration": 526,
+            "duration": 266,
             "activities": [
               {
                 "name": "Before",
@@ -102,7 +109,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "duration": 1,
                 "children": [],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:18.316Z",
+                "startedAt": "2026-12-31T18:55:00.267Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
                   "line": 32
@@ -111,20 +118,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When Sandra requests evaluation of 2 + 3",
                 "outcome": "SUCCESS",
-                "duration": 493,
+                "duration": 238,
                 "children": [
                   {
                     "name": "Sandra requests evaluation of \"2 + 3\"",
                     "outcome": "SUCCESS",
-                    "duration": 464,
+                    "duration": 215,
                     "children": [
                       {
                         "name": "Sandra sends a GET request to /v4?expr endpoint for URL-encoded expression: 2 + 3",
                         "outcome": "SUCCESS",
-                        "duration": 441,
+                        "duration": 194,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:18.335Z",
+                        "startedAt": "2026-12-31T18:55:00.280Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -132,7 +139,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         },
                         "artifacts": [
                           {
-                            "path": "test-runs/3592/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2b3-d51bc5bd48.json",
+                            "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2b3-cf8f2f9188.json",
                             "type": "screenshot"
                           }
                         ],
@@ -141,17 +148,17 @@ window.__SERENITY_REPORT_DATA__ = {
                           "url": "http://api.mathjs.org/v4?expr=2%2B3",
                           "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.19.0\nAccept-Encoding: gzip, compress, deflate, br",
                           "statusCode": 200,
-                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 20 Aug 2026 12:43:18 GMT\netag: W/\"1-rDR41po8gfpi5g9cNpYWWk5easQ\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=TjEC8DcXP5nRB0Lvm3fw075Cf8Cf%2Fhlkt6PvgeSQgcc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787229798\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=TjEC8DcXP5nRB0Lvm3fw075Cf8Cf%2Fhlkt6PvgeSQgcc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787229798\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 996429\nx-ratelimit-reset: 1787269008\nconnection: close",
+                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:00 GMT\netag: W/\"1-rDR41po8gfpi5g9cNpYWWk5easQ\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743300\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743300\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 994941\nx-ratelimit-reset: 1798768271\nconnection: close",
                           "responseBody": "5"
                         }
                       },
                       {
                         "name": "Sandra ensures that the status of the last response does equal 200",
                         "outcome": "SUCCESS",
-                        "duration": 2,
+                        "duration": 1,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:18.787Z",
+                        "startedAt": "2026-12-31T18:55:00.484Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -160,7 +167,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:43:18.335Z",
+                    "startedAt": "2026-12-31T18:55:00.280Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 10,
@@ -169,7 +176,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:18.317Z",
+                "startedAt": "2026-12-31T18:55:00.268Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 15
@@ -183,10 +190,10 @@ window.__SERENITY_REPORT_DATA__ = {
                   {
                     "name": "Sandra ensures that the body of the last response does equal 5",
                     "outcome": "SUCCESS",
-                    "duration": 1,
+                    "duration": 0,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:43:18.814Z",
+                    "startedAt": "2026-12-31T18:55:00.509Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 15,
@@ -195,7 +202,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:18.811Z",
+                "startedAt": "2026-12-31T18:55:00.506Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 16
@@ -210,7 +217,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "expected_result": "-1"
             },
             "outcome": "SUCCESS",
-            "duration": 240,
+            "duration": 200,
             "activities": [
               {
                 "name": "Before",
@@ -218,7 +225,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "duration": 0,
                 "children": [],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:18.844Z",
+                "startedAt": "2026-12-31T18:55:00.535Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
                   "line": 32
@@ -227,20 +234,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When Sandra requests evaluation of 2 - 3",
                 "outcome": "SUCCESS",
-                "duration": 212,
+                "duration": 175,
                 "children": [
                   {
                     "name": "Sandra requests evaluation of \"2 - 3\"",
                     "outcome": "SUCCESS",
-                    "duration": 194,
+                    "duration": 160,
                     "children": [
                       {
                         "name": "Sandra sends a GET request to /v4?expr endpoint for URL-encoded expression: 2 - 3",
                         "outcome": "SUCCESS",
-                        "duration": 172,
+                        "duration": 139,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:18.851Z",
+                        "startedAt": "2026-12-31T18:55:00.540Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -248,7 +255,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         },
                         "artifacts": [
                           {
-                            "path": "test-runs/3592/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-3-e245eaf780.json",
+                            "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-3-8807876f5e.json",
                             "type": "screenshot"
                           }
                         ],
@@ -257,7 +264,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "url": "http://api.mathjs.org/v4?expr=2-3",
                           "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.19.0\nAccept-Encoding: gzip, compress, deflate, br",
                           "statusCode": 200,
-                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 2\ncontent-type: text/html; charset=utf-8\ndate: Thu, 20 Aug 2026 12:43:18 GMT\netag: W/\"2-eYSwoOE5yrrbWvx3VtRz+zTSOBk\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=TjEC8DcXP5nRB0Lvm3fw075Cf8Cf%2Fhlkt6PvgeSQgcc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787229798\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=TjEC8DcXP5nRB0Lvm3fw075Cf8Cf%2Fhlkt6PvgeSQgcc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787229798\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 999360\nx-ratelimit-reset: 1787305081\nconnection: close",
+                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 2\ncontent-type: text/html; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:00 GMT\netag: W/\"2-eYSwoOE5yrrbWvx3VtRz+zTSOBk\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743300\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743300\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 997387\nx-ratelimit-reset: 1798800752\nconnection: close",
                           "responseBody": "-1"
                         }
                       },
@@ -267,7 +274,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         "duration": 1,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:19.034Z",
+                        "startedAt": "2026-12-31T18:55:00.689Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -276,7 +283,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:43:18.851Z",
+                    "startedAt": "2026-12-31T18:55:00.540Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 10,
@@ -285,7 +292,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:18.844Z",
+                "startedAt": "2026-12-31T18:55:00.535Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 15
@@ -294,15 +301,15 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should get -1",
                 "outcome": "SUCCESS",
-                "duration": 15,
+                "duration": 12,
                 "children": [
                   {
                     "name": "Sandra ensures that the body of the last response does equal -1",
                     "outcome": "SUCCESS",
-                    "duration": 1,
+                    "duration": 0,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:43:19.058Z",
+                    "startedAt": "2026-12-31T18:55:00.713Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 15,
@@ -311,7 +318,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.056Z",
+                "startedAt": "2026-12-31T18:55:00.711Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 16
@@ -326,15 +333,15 @@ window.__SERENITY_REPORT_DATA__ = {
               "expected_result": "6"
             },
             "outcome": "SUCCESS",
-            "duration": 240,
+            "duration": 208,
             "activities": [
               {
                 "name": "Before",
                 "outcome": "SUCCESS",
-                "duration": 0,
+                "duration": 1,
                 "children": [],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.086Z",
+                "startedAt": "2026-12-31T18:55:00.736Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
                   "line": 32
@@ -343,20 +350,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When Sandra requests evaluation of 2 * 2 + 2",
                 "outcome": "SUCCESS",
-                "duration": 214,
+                "duration": 183,
                 "children": [
                   {
                     "name": "Sandra requests evaluation of \"2 * 2 + 2\"",
                     "outcome": "SUCCESS",
-                    "duration": 197,
+                    "duration": 169,
                     "children": [
                       {
                         "name": "Sandra sends a GET request to /v4?expr endpoint for URL-encoded expression: 2 * 2 + 2",
                         "outcome": "SUCCESS",
-                        "duration": 176,
+                        "duration": 148,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:19.092Z",
+                        "startedAt": "2026-12-31T18:55:00.741Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -364,7 +371,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         },
                         "artifacts": [
                           {
-                            "path": "test-runs/3592/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2-2b2-e106329994.json",
+                            "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2-2b2-914df7445c.json",
                             "type": "screenshot"
                           }
                         ],
@@ -373,7 +380,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           "url": "http://api.mathjs.org/v4?expr=2*2%2B2",
                           "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.19.0\nAccept-Encoding: gzip, compress, deflate, br",
                           "statusCode": 200,
-                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 20 Aug 2026 12:43:19 GMT\netag: W/\"1-wd/ZbuqMwrYnhSdbyjisJhJW4ng\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787229799\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787229799\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 997446\nx-ratelimit-reset: 1787269013\nconnection: close",
+                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:00 GMT\netag: W/\"1-wd/ZbuqMwrYnhSdbyjisJhJW4ng\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743300\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=E6n%2Bpq5g%2Fd31RZA7lYj%2FQ5PRpFuVl2cBl23ahjippB0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743300\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 997196\nx-ratelimit-reset: 1798794481\nconnection: close",
                           "responseBody": "6"
                         }
                       },
@@ -383,7 +390,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         "duration": 1,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:19.278Z",
+                        "startedAt": "2026-12-31T18:55:00.899Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -392,7 +399,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:43:19.092Z",
+                    "startedAt": "2026-12-31T18:55:00.741Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 10,
@@ -401,7 +408,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.086Z",
+                "startedAt": "2026-12-31T18:55:00.737Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 15
@@ -410,15 +417,15 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should get 6",
                 "outcome": "SUCCESS",
-                "duration": 13,
+                "duration": 12,
                 "children": [
                   {
                     "name": "Sandra ensures that the body of the last response does equal 6",
                     "outcome": "SUCCESS",
-                    "duration": 1,
+                    "duration": 0,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:43:19.302Z",
+                    "startedAt": "2026-12-31T18:55:00.922Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 15,
@@ -427,7 +434,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.300Z",
+                "startedAt": "2026-12-31T18:55:00.921Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 16
@@ -442,7 +449,7 @@ window.__SERENITY_REPORT_DATA__ = {
               "expected_result": "6"
             },
             "outcome": "SUCCESS",
-            "duration": 237,
+            "duration": 209,
             "activities": [
               {
                 "name": "Before",
@@ -450,7 +457,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "duration": 0,
                 "children": [],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.328Z",
+                "startedAt": "2026-12-31T18:55:00.946Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
                   "line": 32
@@ -459,20 +466,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When Sandra requests evaluation of 2 + 2 * 2",
                 "outcome": "SUCCESS",
-                "duration": 212,
+                "duration": 185,
                 "children": [
                   {
                     "name": "Sandra requests evaluation of \"2 + 2 * 2\"",
                     "outcome": "SUCCESS",
-                    "duration": 197,
+                    "duration": 172,
                     "children": [
                       {
                         "name": "Sandra sends a GET request to /v4?expr endpoint for URL-encoded expression: 2 + 2 * 2",
                         "outcome": "SUCCESS",
-                        "duration": 175,
+                        "duration": 150,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:19.333Z",
+                        "startedAt": "2026-12-31T18:55:00.949Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -480,7 +487,7 @@ window.__SERENITY_REPORT_DATA__ = {
                         },
                         "artifacts": [
                           {
-                            "path": "test-runs/3592/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2b2-2-ad36b1c4c7.json",
+                            "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-get-http---api-mathjs-org-v4-expr-2-2b2-2-6b71642847.json",
                             "type": "screenshot"
                           }
                         ],
@@ -489,17 +496,17 @@ window.__SERENITY_REPORT_DATA__ = {
                           "url": "http://api.mathjs.org/v4?expr=2%2B2*2",
                           "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.19.0\nAccept-Encoding: gzip, compress, deflate, br",
                           "statusCode": 200,
-                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 20 Aug 2026 12:43:19 GMT\netag: W/\"1-wd/ZbuqMwrYnhSdbyjisJhJW4ng\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787229799\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787229799\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 997350\nx-ratelimit-reset: 1787267334\nconnection: close",
+                          "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 1\ncontent-type: text/html; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:01 GMT\netag: W/\"1-wd/ZbuqMwrYnhSdbyjisJhJW4ng\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743301\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743301\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 995113\nx-ratelimit-reset: 1798768262\nconnection: close",
                           "responseBody": "6"
                         }
                       },
                       {
                         "name": "Sandra ensures that the status of the last response does equal 200",
                         "outcome": "SUCCESS",
-                        "duration": 1,
+                        "duration": 0,
                         "children": [],
                         "type": "Interaction",
-                        "startedAt": "2026-08-20T12:43:19.519Z",
+                        "startedAt": "2026-12-31T18:55:01.110Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                           "line": 10,
@@ -508,7 +515,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:43:19.333Z",
+                    "startedAt": "2026-12-31T18:55:00.949Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 10,
@@ -517,7 +524,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.328Z",
+                "startedAt": "2026-12-31T18:55:00.946Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 15
@@ -526,7 +533,7 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should get 6",
                 "outcome": "SUCCESS",
-                "duration": 13,
+                "duration": 12,
                 "children": [
                   {
                     "name": "Sandra ensures that the body of the last response does equal 6",
@@ -534,7 +541,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     "duration": 0,
                     "children": [],
                     "type": "Interaction",
-                    "startedAt": "2026-08-20T12:43:19.543Z",
+                    "startedAt": "2026-12-31T18:55:01.133Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                       "line": 15,
@@ -543,7 +550,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:43:19.540Z",
+                "startedAt": "2026-12-31T18:55:01.131Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
                   "line": 16
@@ -558,8 +565,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Multiple expressions",
       "category": "Expressions",
       "outcome": "SUCCESS",
-      "duration": 241,
-      "startedAt": "2026-08-20T12:43:19.566Z",
+      "duration": 204,
+      "startedAt": "2026-12-31T18:55:01.155Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
         "line": 30
@@ -585,7 +592,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 1,
           "children": [],
           "type": "Task",
-          "startedAt": "2026-08-20T12:43:19.566Z",
+          "startedAt": "2026-12-31T18:55:01.155Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
             "line": 32
@@ -594,20 +601,20 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "When Sandra requests evaluation of:\n| expression |\n| 2 + 3      |\n| 2 - 3      |\n| 2 * 2 + 2  |\n| 2 + 2 * 2  |",
           "outcome": "SUCCESS",
-          "duration": 209,
+          "duration": 176,
           "children": [
             {
               "name": "Sandra requests evaluation of multiple expressions",
               "outcome": "SUCCESS",
-              "duration": 193,
+              "duration": 162,
               "children": [
                 {
                   "name": "Sandra sends a POST request to '/v4'",
                   "outcome": "SUCCESS",
-                  "duration": 171,
+                  "duration": 140,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:43:19.576Z",
+                  "startedAt": "2026-12-31T18:55:01.162Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                     "line": 20,
@@ -615,7 +622,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3592/serenity-js-cucumber-template-1/artifact-post-http---api-mathjs-org-v4-a91718eed9.json",
+                      "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-post-http---api-mathjs-org-v4-5fd5e336f0.json",
                       "type": "screenshot"
                     }
                   ],
@@ -625,7 +632,7 @@ window.__SERENITY_REPORT_DATA__ = {
                     "requestHeaders": "Accept: application/json, text/plain, */*\nContent-Type: application/json\nUser-Agent: axios/1.19.0\nContent-Length: 50\nAccept-Encoding: gzip, compress, deflate, br",
                     "requestBody": "{\"expr\":[\"2 + 3\",\"2 - 3\",\"2 * 2 + 2\",\"2 + 2 * 2\"]}",
                     "statusCode": 200,
-                    "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 42\ncontent-type: application/json; charset=utf-8\ndate: Thu, 20 Aug 2026 12:43:19 GMT\netag: W/\"2a-25tc5YISkPLz5nqHaq97u28qC20\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1787229799\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=C4gLhNE3oSQB4DW9xBwsQPvwLiVQXRtUO3%2BOJ6Q1EhI%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1787229799\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 997445\nx-ratelimit-reset: 1787269013\nconnection: close",
+                    "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 42\ncontent-type: application/json; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:01 GMT\netag: W/\"2a-25tc5YISkPLz5nqHaq97u28qC20\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743301\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743301\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 994940\nx-ratelimit-reset: 1798768271\nconnection: close",
                     "responseBody": "{\n    \"result\": [\n        \"5\",\n        \"-1\",\n        \"6\",\n        \"6\"\n    ],\n    \"error\": null\n}"
                   }
                 },
@@ -635,7 +642,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   "duration": 1,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:43:19.758Z",
+                  "startedAt": "2026-12-31T18:55:01.312Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                     "line": 20,
@@ -644,7 +651,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:43:19.576Z",
+              "startedAt": "2026-12-31T18:55:01.161Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                 "line": 20,
@@ -653,7 +660,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:43:19.571Z",
+          "startedAt": "2026-12-31T18:55:01.158Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
             "line": 34
@@ -662,15 +669,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Then she should get following results:\n| expected_result |\n| 5               |\n| -1              |\n| 6               |\n| 6               |",
           "outcome": "SUCCESS",
-          "duration": 15,
+          "duration": 13,
           "children": [
             {
               "name": "Sandra ensures that the body of the last response does have property result that does equal [ \"5\", \"-1\", \"6\", \"6\" ]",
               "outcome": "SUCCESS",
-              "duration": 1,
+              "duration": 2,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-08-20T12:43:19.784Z",
+              "startedAt": "2026-12-31T18:55:01.336Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
                 "line": 25,
@@ -679,7 +686,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:43:19.781Z",
+          "startedAt": "2026-12-31T18:55:01.335Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
             "line": 40
@@ -914,6 +921,120 @@ window.__SERENITY_REPORT_DATA__ = {
               }
             }
           ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "3594",
+          "timestamp": "2026-12-31T18:55:00.945Z",
+          "duration": 204,
+          "activities": [
+            {
+              "name": "Before",
+              "outcome": "SUCCESS",
+              "duration": 1,
+              "children": [],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:55:01.155Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/support/serenity.config.ts",
+                "line": 32
+              }
+            },
+            {
+              "name": "When Sandra requests evaluation of:\n| expression |\n| 2 + 3      |\n| 2 - 3      |\n| 2 * 2 + 2  |\n| 2 + 2 * 2  |",
+              "outcome": "SUCCESS",
+              "duration": 176,
+              "children": [
+                {
+                  "name": "Sandra requests evaluation of multiple expressions",
+                  "outcome": "SUCCESS",
+                  "duration": 162,
+                  "children": [
+                    {
+                      "name": "Sandra sends a POST request to '/v4'",
+                      "outcome": "SUCCESS",
+                      "duration": 140,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:55:01.162Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
+                        "line": 20,
+                        "column": 27
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3594/serenity-js-cucumber-template-1/artifact-post-http---api-mathjs-org-v4-5fd5e336f0.json",
+                          "type": "screenshot"
+                        }
+                      ],
+                      "restQuery": {
+                        "method": "POST",
+                        "url": "http://api.mathjs.org/v4",
+                        "requestHeaders": "Accept: application/json, text/plain, */*\nContent-Type: application/json\nUser-Agent: axios/1.19.0\nContent-Length: 50\nAccept-Encoding: gzip, compress, deflate, br",
+                        "requestBody": "{\"expr\":[\"2 + 3\",\"2 - 3\",\"2 * 2 + 2\",\"2 + 2 * 2\"]}",
+                        "statusCode": 200,
+                        "responseHeaders": "access-control-allow-headers: Content-Type, X-Requested-With\naccess-control-allow-methods: GET, POST, OPTIONS\naccess-control-allow-origin: *\ncontent-length: 42\ncontent-type: application/json; charset=utf-8\ndate: Thu, 31 Dec 2026 18:55:01 GMT\netag: W/\"2a-25tc5YISkPLz5nqHaq97u28qC20\"\nnel: {\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}\nreport-to: {\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798743301\"}],\"max_age\":3600}\nreporting-endpoints: heroku-nel=\"https://nel.heroku.com/reports?s=9QIvA%2FAceSqSVCv5s0RnZIXScXLlgaw%2Bn9ZFczusatk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798743301\"\nserver: Heroku\nvary: Accept-Encoding\nvia: 1.1 heroku-router\nx-powered-by: Express\nx-ratelimit-limit: 1000000\nx-ratelimit-remaining: 994940\nx-ratelimit-reset: 1798768271\nconnection: close",
+                        "responseBody": "{\n    \"result\": [\n        \"5\",\n        \"-1\",\n        \"6\",\n        \"6\"\n    ],\n    \"error\": null\n}"
+                      }
+                    },
+                    {
+                      "name": "Sandra ensures that the status of the last response does equal 200",
+                      "outcome": "SUCCESS",
+                      "duration": 1,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:55:01.312Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
+                        "line": 20,
+                        "column": 27
+                      }
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:55:01.161Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
+                    "line": 20,
+                    "column": 27
+                  }
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:55:01.158Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
+                "line": 34
+              }
+            },
+            {
+              "name": "Then she should get following results:\n| expected_result |\n| 5               |\n| -1              |\n| 6               |\n| 6               |",
+              "outcome": "SUCCESS",
+              "duration": 13,
+              "children": [
+                {
+                  "name": "Sandra ensures that the body of the last response does have property result that does equal [ \"5\", \"-1\", \"6\", \"6\" ]",
+                  "outcome": "SUCCESS",
+                  "duration": 2,
+                  "children": [],
+                  "type": "Interaction",
+                  "startedAt": "2026-12-31T18:55:01.336Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/step_definitions/expressions.steps.ts",
+                    "line": 25,
+                    "column": 16
+                  }
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:55:01.335Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-template/serenity-js-cucumber-template/features/mathjs-api/expressions.feature",
+                "line": 40
+              }
+            }
+          ]
         }
       ],
       "narrative": "<p><a href=\"https://mathjs.org/\">math.js</a> is available as a RESTful API at <a href=\"https://api.mathjs.org/\">api.mathjs.org</a>.</p>\n<p>Evaluations can be done via GET or POST requests.\nThe duration per evaluation of this free service is limited to 10 seconds,\nwith a maximum of 10,000 requests per day.</p>\n",
@@ -996,6 +1117,32 @@ window.__SERENITY_REPORT_DATA__ = {
         "consistency": 100,
         "completeness": 100
       }
+    },
+    {
+      "timestamp": "2026-12-31T18:55:00.945Z",
+      "duration": 883,
+      "outcomes": {
+        "passed": 2,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "compromised": 0,
+        "error": 0
+      },
+      "label": "3594",
+      "slowest": 883,
+      "fastest": 204,
+      "average": 544,
+      "commit": "747e179d135cb0f1c1ebb35f153a0ca373d33a32",
+      "branch": "main",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-template/actions/runs/53020605859",
+      "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-template",
+      "score": {
+        "confidence": 100,
+        "passRate": 100,
+        "consistency": 100,
+        "completeness": 100
+      }
     }
   ],
   "tags": [
@@ -1031,7 +1178,7 @@ window.__SERENITY_REPORT_DATA__ = {
     "nodeVersion": "v24.19.0",
     "os": {
       "name": "linux",
-      "version": "6.17.0-1022-azure",
+      "version": "7.0.0-1021-aws",
       "arch": "x64"
     },
     "serenityVersion": "3.45.7",
@@ -1042,12 +1189,12 @@ window.__SERENITY_REPORT_DATA__ = {
     "browsers": [],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "3592",
+      "buildNumber": "3594",
       "branch": "main",
-      "commit": "53bb00fec6a6785c7fbdb00237d4da182e035802",
-      "commitMessage": "Merge pull request #1025 from serenity-js/docs/improve-readme-onboarding",
-      "commitAuthor": "Jan Molak",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-template/actions/runs/32370212205",
+      "commit": "747e179d135cb0f1c1ebb35f153a0ca373d33a32",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#1026)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-template/actions/runs/53020605859",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-template",
       "triggeredBy": "jan-molak"
@@ -1099,6 +1246,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "outcome": "SUCCESS",
                 "executionHistory": [
                   "SUCCESS",
+                  "SUCCESS",
                   "SUCCESS"
                 ]
               },
@@ -1106,6 +1254,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "name": "Multiple expressions",
                 "outcome": "SUCCESS",
                 "executionHistory": [
+                  "SUCCESS",
                   "SUCCESS",
                   "SUCCESS"
                 ]
